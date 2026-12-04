@@ -3,7 +3,7 @@
 Summary: SmartMet tools for grid support
 Name: %{SPECNAME}
 Version: 26.12.4
-Release: 1%{?dist}.fmi
+Release: 2%{?dist}.fmi
 License: MIT
 Group: SmartMet/Plugins
 URL: https://github.com/fmidev/smartmet-plugin-grid-gui
@@ -26,7 +26,7 @@ BuildRequires: %{smartmet_boost}-devel
 BuildRequires: smartmet-library-macgyver-devel >= 26.12.3
 BuildRequires: smartmet-library-spine-devel >= 26.12.3
 BuildRequires: smartmet-library-grid-files-devel >= 26.12.4
-BuildRequires: smartmet-library-grid-content-devel >= 26.12.4
+BuildRequires: smartmet-library-grid-content-devel >= 26.12.4-3
 BuildRequires: gdal312-devel
 BuildRequires: postgresql15-devel
 BuildRequires: omniORB-devel >= 4.3.0
@@ -43,7 +43,7 @@ BuildRequires: krb5-devel
 #Requires: smartmet-server >= 26.10.11
 Requires: smartmet-library-macgyver >= 26.12.3
 Requires: smartmet-library-grid-files >= 26.12.4
-Requires: smartmet-library-grid-content >= 26.12.4
+Requires: smartmet-library-grid-content >= 26.12.4-3
 Requires: openldap
 Requires: openssl-libs
 Requires: krb5-devel
@@ -288,6 +288,9 @@ if [ $1 -eq 0 ]; then
 fi
 
 %changelog
+* Fri Dec 4 2026 Mika Heiskanen <mika.heiskanen@fmi.fi> - 26.12.4-2.fmi
+- Rebuilt for the grid-content and grid engine ABI changes
+
 * Fri Dec 4 2026 Mika Heiskanen <mika.heiskanen@fmi.fi> - 26.12.4-1.fmi
 - Repackaged due to grid-files and grid-content ABI changes
 
