@@ -2,8 +2,8 @@
 %define SPECNAME smartmet-tools-%{DIRNAME}
 Summary: SmartMet tools for grid support
 Name: %{SPECNAME}
-Version: 26.12.4
-Release: 2%{?dist}.fmi
+Version: 26.12.12
+Release: 1%{?dist}.fmi
 License: MIT
 Group: SmartMet/Plugins
 URL: https://github.com/fmidev/smartmet-plugin-grid-gui
@@ -25,8 +25,8 @@ BuildRequires: make
 BuildRequires: %{smartmet_boost}-devel
 BuildRequires: smartmet-library-macgyver-devel >= 26.12.3
 BuildRequires: smartmet-library-spine-devel >= 26.12.3
-BuildRequires: smartmet-library-grid-files-devel >= 26.12.4
-BuildRequires: smartmet-library-grid-content-devel >= 26.12.4-3
+BuildRequires: smartmet-library-grid-files-devel >= 26.12.12
+BuildRequires: smartmet-library-grid-content-devel >= 26.12.12
 BuildRequires: gdal312-devel
 BuildRequires: postgresql15-devel
 BuildRequires: omniORB-devel >= 4.3.0
@@ -42,8 +42,8 @@ BuildRequires: krb5-devel
 #Requires: smartmet-library-spine >= 26.10.11
 #Requires: smartmet-server >= 26.10.11
 Requires: smartmet-library-macgyver >= 26.12.3
-Requires: smartmet-library-grid-files >= 26.12.4
-Requires: smartmet-library-grid-content >= 26.12.4-3
+Requires: smartmet-library-grid-files >= 26.12.12
+Requires: smartmet-library-grid-content >= 26.12.12
 Requires: openldap
 Requires: openssl-libs
 Requires: krb5-devel
@@ -288,6 +288,9 @@ if [ $1 -eq 0 ]; then
 fi
 
 %changelog
+* Sat Dec 12 2026 Mika Heiskanen <mika.heiskanen@fmi.fi> - 26.12.12-1.fmi
+- Rebuilt against grid-files 26.12.12 (ABI change)
+
 * Fri Dec 4 2026 Mika Heiskanen <mika.heiskanen@fmi.fi> - 26.12.4-2.fmi
 - Rebuilt for the grid-content and grid engine ABI changes
 
